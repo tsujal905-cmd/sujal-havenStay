@@ -1,0 +1,45 @@
+/* Haven Stay / StayScape — Reusable Custom CSS3 Rules & Box Model Utilities */
+
+:root {
+  --brand-primary: #ff385c;
+  --brand-dark: #e00b41;
+  --surface-card: #ffffff;
+  --border-subtle: #e2e8f0;
+  --focus-ring: rgba(255, 56, 92, 0.35);
+}
+
+/* Consistent Box Model across all components */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Accessible visible keyboard focus indicators */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+/* Reusable Flexbox & CSS Grid layout helpers */
+.hs-card-surface {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hs-card-surface:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Spinner border width helper */
+.border-3 {
+  border-width: 3px;
+}
